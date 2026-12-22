@@ -1,0 +1,20 @@
+VƯỜN HOA TULIP — BẢN MÃ NGUỒN
+
+1. Giải nén file ZIP.
+2. Mở thư mục VuonHoaTulip bằng Visual Studio Code.
+3. Mở terminal tại thư mục, chạy:
+   python -m http.server 8000
+4. Truy cập http://localhost:8000 bằng trình duyệt.
+   Hoặc dùng Live Server trong VS Code.
+
+index.html: nội dung, giao diện, thiệp, trình phát nhạc.
+wind.js: hiệu ứng hoa đung đưa.
+smile-gate.js: thử thách nụ cười tùy chọn.
+smile/: thư viện, mô hình nhận diện và giấy phép.
+tulips.png, photo.webp: ảnh nền và ảnh thiệp.
+
+Camera cần localhost hoặc HTTPS và quyền truy cập tự nguyện.
+Ảnh camera không được lưu hay tải lên. Có thể mở không dùng camera.
+Nhạc hiện dùng Apple Music, cần mạng và có thể phải bấm phát.
+Không có tệp MP3 trong gói này.
+Ảnh thiệp là ảnh riêng: chỉ chia sẻ hoặc đăng công khai khi có sự đồng ý.
