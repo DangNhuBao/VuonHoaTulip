@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#b65f68">
 <meta name="description" content="Một vườn tulip gửi đến người dễ thương.">
-<title>Hoa của người dễ thương đặt 🌷🌷</title>
+<title>Đơn hàng 50k</title>
 <style>
 *{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#fff9f5;background:#382b26}body{overflow:hidden}button{font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}button:focus-visible{outline:3px solid #fff;outline-offset:5px}
 .scene{isolation:isolate;position:relative;min-height:100svh;height:100dvh;overflow:hidden;display:grid;place-items:center}
@@ -57,7 +57,7 @@
 .music-actions{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:4px 4px 1px}
 .music-actions button{min-height:32px;background:none;border:0;color:#fff8f3;text-decoration:underline;text-underline-offset:3px;font-size:.8rem;padding:4px 2px}
 
-/* Local, optional smile challenge; no recording or uploads. */
+/* Smile recognition runs on this device. */
 .smile-gate{position:absolute;inset:0;z-index:10;display:grid;place-items:center;padding:14px;overflow:auto;background:linear-gradient(155deg,#592f3d95,#321b2dbb);backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px);transition:opacity .55s ease,visibility .55s ease}
 .smile-gate.unlocked{opacity:0;visibility:hidden;pointer-events:none}
 .smile-card{width:min(100%,355px);border:1px solid #f9dbd08a;border-radius:25px;background:#fff6ef;color:#773947;padding:23px 20px 18px;box-shadow:0 26px 65px #28121d55;text-align:center;display:flex;flex-direction:column;align-items:center;gap:12px}
@@ -72,7 +72,6 @@
 .smile-progress{height:5px;width:100%;max-width:210px;border-radius:10px;overflow:hidden;background:#efd3d5}
 .smile-progress span{display:block;height:100%;width:0;border-radius:10px;background:#b96279;transition:width .15s linear}
 .camera-btn{background:#ad5e72;color:#fff8f4;border:0;box-shadow:0 6px 17px #9a51682d;min-width:190px}.camera-btn:hover{background:#a14d64}.camera-btn:disabled{opacity:.75;cursor:wait}
-.manual-open{color:#854653;background:none;border:0;text-decoration:underline;text-underline-offset:4px;font-size:.88rem;padding:8px 4px;min-height:40px}
 @media(max-height:570px){.smile-card{padding:13px 15px;gap:8px}.camera-window{width:130px}.smile-symbol{font-size:46px}.camera-status{min-height:31px}.smile-card h2{font-size:1.65rem}}
 @media(prefers-reduced-motion:reduce){.smile-gate,.smile-progress span{transition:none}}
 </style>
@@ -85,7 +84,7 @@
 <div class="delivery"><div class="price">Nguyên vườn: <strong>50.000đ</strong><br>Chưa thanh toán :))</div><button class="receive" id="receive">Nhận hoa 🌷</button></div>
 </section>
 <section class="reveal" id="reveal" aria-hidden="true" inert>
-<div class="memory"><img class="portrait" src="photo.webp" alt="Ảnh kỷ niệm của người nhận"><h2>bông hoa xinh nhất</h2><p>hết 50k nha bạn tui🫶</p><button class="again" id="again">Ngắm vườn hoa lại</button></div>
+<div class="memory"><img class="portrait" src="photo.webp" alt="Ảnh kỷ niệm của người nhận"><h2>bông hoa xinh nhất</h2><p>bớt thức khuya lại giùm tui ạ🫤</p><button class="again" id="again">Ngắm vườn hoa lại</button></div>
 </section>
 <button type="button" class="sound" id="sound" aria-expanded="false" aria-controls="musicDock" hidden>♫ Nhạc</button>
 <section class="intro" id="intro" aria-label="Mở quà" inert>
@@ -105,7 +104,6 @@
   <div class="camera-status" id="cameraStatus" role="status" aria-live="polite">Bật camera và cười trong 2 giây.</div>
   <div class="smile-progress" aria-hidden="true"><span id="smileProgress"></span></div>
   <button class="receive camera-btn" type="button" id="cameraBtn">Bật camera</button>
-  <button class="manual-open" type="button" id="manualOpen">Mở không dùng camera</button>
   <p class="privacy">Camera chỉ xử lý trên thiết bị. Không lưu hoặc gửi ảnh.</p>
  </div>
 </section>
@@ -141,6 +139,6 @@ function closeGift(){scene.classList.remove('open');front.inert=false;reveal.ine
 receive.addEventListener('click',openGift);again.addEventListener('click',closeGift);document.addEventListener('keydown',e=>{if(e.key==='Escape'&&scene.classList.contains('open'))closeGift()});
 </script>
 <script src="wind.js?v=4"></script>
-<script type="module" src="smile-gate.js"></script>
+<script type="module" src="smile-gate.js?v=2"></script>
 </body>
 </html>
