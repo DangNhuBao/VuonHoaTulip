@@ -17,7 +17,19 @@
 @keyframes fall{0%{transform:translate3d(0,-12vh,0) rotate(0);opacity:0}12%{opacity:.82}75%{opacity:.75}100%{transform:translate3d(var(--drift),112vh,0) rotate(360deg);opacity:0}}
 .content{width:min(100% - 36px,460px);text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:space-between;height:100%;padding:max(58px,env(safe-area-inset-top)) 0 max(32px,env(safe-area-inset-bottom));position:relative;z-index:1}
 .copy{padding-top:clamp(12px,4vh,45px);text-shadow:0 2px 18px rgba(65,29,35,.48)}h1{font:italic 500 clamp(2.3rem,8vw,3.8rem)/1.12 Georgia,"Times New Roman",serif;letter-spacing:-.04em;margin:0 0 14px;text-wrap:balance}.copy p{font-size:1rem;margin:0;letter-spacing:.035em}
-.delivery{width:100%;max-width:360px;display:flex;align-items:center;flex-direction:column;gap:14px}.price{font-size:.94rem;text-shadow:0 2px 10px #231a1a;line-height:1.6}.price strong{font-weight:650;font-size:1.1rem}.receive{min-height:54px;border:1px solid #fff9efaa;background:#fff5eb;color:#823f4b;font-weight:680;border-radius:999px;padding:14px 34px;box-shadow:0 6px 30px #27131340;min-width:210px;transition:transform .2s,background .2s}.receive:active{transform:scale(.96)}.receive:hover{background:white}.reveal{position:absolute;inset:0;z-index:3;display:grid;place-items:center;padding:20px;background:rgba(57,25,35,.24);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);opacity:0;visibility:hidden;transition:opacity .7s,visibility .7s;overflow:auto}.scene.open .reveal{opacity:1;visibility:visible}.scene.open .content{opacity:0;pointer-events:none}.memory{width:min(100%,354px);padding:14px 14px 22px;background:rgba(255,247,241,.97);color:#823c4b;text-align:center;border-radius:6px;box-shadow:0 22px 70px #2c14275c;transform:translateY(30px) rotate(-2deg) scale(.92);transition:transform .75s cubic-bezier(.2,.8,.2,1)}.scene.open .memory{transform:translateY(0) rotate(-1deg) scale(1)}.portrait{width:100%;height:min(47vh,430px);object-fit:cover;object-position:center 65%;display:block;border-radius:2px}.memory h2{font:italic 500 clamp(1.55rem,6vw,2rem)/1.2 Georgia,"Times New Roman",serif;letter-spacing:-.03em;margin:17px 8px 8px}.memory p{font-size:.94rem;line-height:1.5;margin:8px 0 0}.again{background:none;color:#88434e;border:0;text-decoration:underline;text-underline-offset:4px;padding:13px 18px 0;min-height:42px;font-size:.92rem}
+.delivery{width:100%;max-width:360px;display:flex;align-items:center;flex-direction:column;gap:14px}.price{font-size:.94rem;text-shadow:0 2px 10px #231a1a;line-height:1.6}.price strong{font-weight:650;font-size:1.1rem}.receive{min-height:54px;border:1px solid #fff9efaa;background:#fff5eb;color:#823f4b;font-weight:680;border-radius:999px;padding:14px 34px;box-shadow:0 6px 30px #27131340;min-width:210px;transition:transform .2s,background .2s}.receive:active{transform:scale(.96)}.receive:hover{background:white}.reveal{position:absolute;inset:0;z-index:3;display:grid;place-items:center;padding:20px;background:rgba(57,25,35,.24);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);opacity:0;visibility:hidden;transition:opacity .7s,visibility .7s;overflow:auto}.scene.open .reveal{opacity:1;visibility:visible}.scene.open .content{opacity:0;pointer-events:none}.memory{width:min(100%,354px);padding:14px 14px 22px;background:rgba(255,247,241,.97);color:#823c4b;text-align:center;border-radius:6px;box-shadow:0 22px 70px #2c14275c;transform:translateY(30px) rotate(-2deg) scale(.92);transition:transform .75s cubic-bezier(.2,.8,.2,1)}.scene.open .memory{transform:translateY(0) rotate(-1deg) scale(1)}.portrait{width:100%;height:min(47vh,430px);object-fit:cover;object-position:center 65%;display:block;border-radius:2px}.memory h2{font:italic 500 clamp(1.55rem,6vw,2rem)/1.2 Georgia,"Times New Roman",serif;letter-spacing:-.03em;margin:17px 8px 8px}.memory p{font-size:.94rem;line-height:1.5;margin:8px 0 0}
+.again{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-height:46px;min-width:min(196px,100%);margin-top:17px;padding:11px 24px;
+  border:1.5px solid #b46277;border-radius:999px;
+  color:#87354e;background:rgba(223,126,153,.12);
+  font-size:.96rem;line-height:1.3;font-weight:600;text-decoration:none;
+  box-shadow:0 3px 8px rgba(126,44,68,.09);
+  transition:background .18s,box-shadow .18s,transform .18s;
+}
+.again:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@media (hover:hover){.again:hover{background:rgba(223,126,153,.23);box-shadow:0 4px 12px rgba(126,44,68,.14)}}
+.again:active{transform:scale(.97);background:rgba(223,126,153,.29);box-shadow:none}
 @media (min-aspect-ratio:4/5){.landscape{background-position:center 52%}.content{padding-top:35px}.memory{max-width:310px}.portrait{height:42vh}.copy{padding-top:0}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.petal{display:none}}
 
@@ -84,7 +96,7 @@
 <div class="delivery"><div class="price">Nguyên vườn: <strong>50.000đ</strong><br>Chưa thanh toán :))</div><button class="receive" id="receive">Nhận hoa 🌷</button></div>
 </section>
 <section class="reveal" id="reveal" aria-hidden="true" inert>
-<div class="memory"><img class="portrait" src="photo.webp" alt="Ảnh kỷ niệm của người nhận"><h2>bông hoa xinh nhất</h2><p>bớt thức khuya lại giùm tui ạ🫤</p><button class="again" id="again">Ngắm vườn hoa lại</button></div>
+<div class="memory"><img class="portrait" src="photo.webp" alt="Ảnh kỷ niệm của người nhận"><h2>Bông Hoa Xinh Đẹp</h2><p>bớt thức khuya lại giùm tui ạ🫤</p><button type="button" class="again" id="again">trở về vườn hoa</button></div>
 </section>
 <button type="button" class="sound" id="sound" aria-expanded="false" aria-controls="musicDock" hidden>♫ Nhạc</button>
 <section class="intro" id="intro" aria-label="Mở quà" inert>
